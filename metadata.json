@@ -1,0 +1,6 @@
+{
+  "name": "SkillBridge",
+  "description": "SkillBridge helps students build practical skills with beginner-friendly technology courses and direct email course access.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
